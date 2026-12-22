@@ -2,7 +2,7 @@
 
 Personal portfolio website for an **Informatics Engineering student** interested in **software development, data science, and artificial intelligence**.
 
-🌐 **Live portfolio:** https://elonaelon000.github.io/my-cv/
+🌐 **Live portfolio:** https://elonatarja.github.io/my-cv/
 
 ## About the Project
 
@@ -94,7 +94,7 @@ my-cv/
 Clone the repository:
 
 ```bash
-git clone https://github.com/elonaelon000/my-cv.git
+git clone https://github.com/elonatarja/my-cv.git
 ```
 
 Then open `index.html` in your browser.
@@ -105,4 +105,4 @@ Then open `index.html` in your browser.
 Informatics Engineering Student  
 Aspiring Data Scientist & Software Developer
 
-GitHub: [@elonaelon000](https://github.com/elonaelon000)
+GitHub: [@elonatarja](https://github.com/elonatarja)
